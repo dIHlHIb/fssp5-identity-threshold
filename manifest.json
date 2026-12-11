@@ -1,0 +1,2057 @@
+[
+  {
+    "units": [
+      -286,
+      -287,
+      -288,
+      -289,
+      -290
+    ],
+    "base_clause": [
+      286,
+      287,
+      288,
+      289,
+      290
+    ],
+    "id": "c000"
+  },
+  {
+    "units": [
+      186
+    ],
+    "spec": "full",
+    "cnf_sha256": "be1074fe1556fcee2bd42f472419cf1e11a39c40f8eac02ad668b0bd9e30aaa7",
+    "lrat_sha256": "0dc9e1fa64753a29b74888e26338e745784ec614697e3b2dba4e48bbd2fbdc05",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144710 lemmas_checked=1151 hints_used=5834 deletions=758",
+    "id": "c001"
+  },
+  {
+    "units": [
+      187
+    ],
+    "spec": "full",
+    "cnf_sha256": "c8b77b5cefa9a0ea6f1246cd2e85ba4aa57c808a63b6c65a5af5aa1b6dd879c8",
+    "lrat_sha256": "3c59e0d7ccf04ad9bb9fbf760c10eb2f1e8d35dc8dc4a6c432d1c79ecccda7fe",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144710 lemmas_checked=10786 hints_used=30540 deletions=9726",
+    "id": "c002"
+  },
+  {
+    "units": [
+      188,
+      286
+    ],
+    "spec": "full",
+    "cnf_sha256": "5d9bf91d518f776d285ae53ce7535a1ff029da47eaac73704ee991739a01653e",
+    "lrat_sha256": "6d12521e106b1818af9afe30660868a087f7f064b7ad964cae660eec544e4a24",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144711 lemmas_checked=11110 hints_used=28540 deletions=10445",
+    "id": "c003"
+  },
+  {
+    "units": [
+      188,
+      287
+    ],
+    "spec": "full",
+    "cnf_sha256": "27c53b6eefe71592e6c7427c399c15b8f3a686f5815bf982869108b304809318",
+    "lrat_sha256": "f6eed5bdce01a5c14946787ad19bdd27f0fa071666e0794c8d42896d182eced1",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144711 lemmas_checked=11067 hints_used=28027 deletions=10444",
+    "id": "c004"
+  },
+  {
+    "units": [
+      188,
+      288,
+      -35,
+      -31,
+      -32,
+      -33,
+      -34
+    ],
+    "spec": "full",
+    "cnf_sha256": "f4c9dc8e4af5a44ca907f4f23ff3ea211c41c78cfda0ba42157d3b78c9c58e5d",
+    "lrat_sha256": "8d502e1f767257fa8a63b3abd0749d8c3cbd78e3df2fa3ab3c23f8314836042c",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144716 lemmas_checked=794 hints_used=1601 deletions=665",
+    "id": "c005"
+  },
+  {
+    "units": [
+      188,
+      288,
+      31
+    ],
+    "spec": "full",
+    "cnf_sha256": "2f5c966c2fbf0c31e386135224675fcd0e8a06267e73927ca5cc1591d3154111",
+    "lrat_sha256": "e525c9040eeb1e66454fe89b7a051376a57bcc37120d8e6d44f476fcbe06f8cf",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144712 lemmas_checked=3625559 hints_used=160844300 deletions=441712",
+    "id": "c006"
+  },
+  {
+    "units": [
+      188,
+      288,
+      32,
+      -240,
+      -236,
+      -237,
+      -238,
+      -239
+    ],
+    "spec": "full",
+    "cnf_sha256": "4d31b0219d1d4361860f574588c890212ad510b0565b15746d6bb4b17201bf8c",
+    "lrat_sha256": "9f9370effbd3841cfb83daeedde7daedd25fc7dce28766e62172707ea2e2194a",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=803 hints_used=1622 deletions=665",
+    "id": "c007"
+  },
+  {
+    "units": [
+      188,
+      288,
+      32,
+      236
+    ],
+    "spec": "full",
+    "cnf_sha256": "691d852aea817516cf80bb3a9cf2a25e3811e6e9d3569445bcd52dea16427376",
+    "lrat_sha256": "89545b33346fbeabd0e2cad782cb3fcb9bab4dfc7becc4dfdb3190027501e4b4",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144713 lemmas_checked=2879591 hints_used=114439654 deletions=486815",
+    "id": "c008"
+  },
+  {
+    "units": [
+      188,
+      288,
+      32,
+      237
+    ],
+    "spec": "full",
+    "cnf_sha256": "86cba1647f68095187eb928d027d2bc678f2d020b44b9bee816caaa0fe0926b2",
+    "lrat_sha256": "e3f16578fb8ab7220dafaf8afe9a744cb06a29cde282c3aff6cbf1ab4b6fcb99",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144713 lemmas_checked=1627142 hints_used=58266243 deletions=363277",
+    "id": "c009"
+  },
+  {
+    "units": [
+      188,
+      288,
+      32,
+      238
+    ],
+    "spec": "full",
+    "cnf_sha256": "3bc39e91e1f9a88659436421458595017cf5d9799bd5558a125b221c1b50fab0",
+    "lrat_sha256": "d8b40dc642d3cb2a797f128bbb65d4643ec7dc1d94c9ded496b56a9e8a14acc7",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144713 lemmas_checked=2758151 hints_used=114526609 deletions=401871",
+    "id": "c010"
+  },
+  {
+    "units": [
+      188,
+      288,
+      32,
+      239
+    ],
+    "spec": "full",
+    "cnf_sha256": "501b287af2b0974ec03769d7761caf1a61f8db572bf1ba4b475ce68dea0b2061",
+    "lrat_sha256": "fef98c763dbe086c48e0a44ab8eac7520875069fac37d1ed953ee76e0af0cca9",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144713 lemmas_checked=2698473 hints_used=105244045 deletions=469075",
+    "id": "c011"
+  },
+  {
+    "units": [
+      188,
+      288,
+      32,
+      240,
+      -25,
+      -21,
+      -22,
+      -23,
+      -24
+    ],
+    "spec": "full",
+    "cnf_sha256": "d77f3c14a619ad90ab86c08e489526b215ff8ffe60bfcac51a81ae0f24a0b394",
+    "lrat_sha256": "67ff5be0fb3279f1e319f50e44dc38788255deca7df7027e4ffcf312168c132f",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144718 lemmas_checked=829 hints_used=1687 deletions=666",
+    "id": "c012"
+  },
+  {
+    "units": [
+      188,
+      288,
+      32,
+      240,
+      21
+    ],
+    "spec": "full",
+    "cnf_sha256": "31680a816f2b5903a7b56a67fa20a56b5efa2c0522e648c34ab48d0ee48696e6",
+    "lrat_sha256": "6adb52859266ce7d47966533778a5de7daeda2602cfb6e213c4c53e8259c7d81",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144714 lemmas_checked=756268 hints_used=24917776 deletions=170256",
+    "id": "c013"
+  },
+  {
+    "units": [
+      188,
+      288,
+      32,
+      240,
+      22
+    ],
+    "spec": "full",
+    "cnf_sha256": "905755e573218359f2aa4caae47a613231e0943b7fa2267f527b32bbd6e5abc0",
+    "lrat_sha256": "35ff82d293f844d2c63685fcbd61623f6c6861cb1ba6a1257041073dcc9468e5",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144714 lemmas_checked=818 hints_used=1657 deletions=665",
+    "id": "c014"
+  },
+  {
+    "units": [
+      188,
+      288,
+      32,
+      240,
+      23
+    ],
+    "spec": "full",
+    "cnf_sha256": "52beef7ffd87b06c9c13f49d5022971500dbb444feff869a607ce562dd8a31cc",
+    "lrat_sha256": "65fafe9e5bffee95ebbe93a4e7564f070d63961d42f996ee48628da907b0840e",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144714 lemmas_checked=697980 hints_used=22201194 deletions=193638",
+    "id": "c015"
+  },
+  {
+    "units": [
+      188,
+      288,
+      32,
+      240,
+      24
+    ],
+    "spec": "full",
+    "cnf_sha256": "107fe53fe84f9c9a9a6059b4333b3530cf6b370f0e474598a3175d9d9ee8b3e7",
+    "lrat_sha256": "0b8812a96632250d26c739bff39a09d5d12305db4ef2ca8b5b79ec68fe1c24ce",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144714 lemmas_checked=696322 hints_used=22681206 deletions=159204",
+    "id": "c016"
+  },
+  {
+    "units": [
+      188,
+      288,
+      32,
+      240,
+      25
+    ],
+    "spec": "full",
+    "cnf_sha256": "4b891f94eceacffd658350660269b3108b580d925df1e8322f0c4e7f5e11e6ec",
+    "lrat_sha256": "e0f571d7e78de685df359860d9cc9574df75d6d34f74bb3025a6cba2578d0d87",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144714 lemmas_checked=818 hints_used=1657 deletions=665",
+    "id": "c017"
+  },
+  {
+    "units": [
+      188,
+      288,
+      33
+    ],
+    "spec": "full",
+    "cnf_sha256": "7081bb2150deb02e7923723f709776118421f431e9fd371b05ba3c6281949df4",
+    "lrat_sha256": "3666f131983f273ce1d44204cf104fd6e56e7d766aa858ed2d50ae644fcb2cd0",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144712 lemmas_checked=4236932 hints_used=185567155 deletions=592668",
+    "id": "c018"
+  },
+  {
+    "units": [
+      188,
+      288,
+      34
+    ],
+    "spec": "full",
+    "cnf_sha256": "6c791a75a35b4abfd279d6b586d89eb1809a46a9804e1bf64504e130ac278f39",
+    "lrat_sha256": "190ae0afee9402d690aeca310d6ace0bca5c4f386ee690a03ddef4a392b02a8d",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144712 lemmas_checked=3952249 hints_used=168997664 deletions=531958",
+    "id": "c019"
+  },
+  {
+    "units": [
+      188,
+      288,
+      35
+    ],
+    "spec": "full",
+    "cnf_sha256": "3091c011aea863f070bf07a2dbf43be7907ae24c9e9711f4c9d1cb29a31ce56b",
+    "lrat_sha256": "51f5b65979ae2b47f0f244c707ef00286b0a18b183cfa8541e903c77b3806659",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144712 lemmas_checked=2318940 hints_used=97366136 deletions=372022",
+    "id": "c020"
+  },
+  {
+    "units": [
+      188,
+      289,
+      -181,
+      -182,
+      -183,
+      -184,
+      -185
+    ],
+    "spec": "full",
+    "cnf_sha256": "43a778c84fe2a3a1ab389289ba1c9782b52e4abf2f2d114e631bb1f831482cf1",
+    "lrat_sha256": "86f8077b91628ca4ec5e7630acb64f949136a491da9850ec5b264442c566c4e3",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144716 lemmas_checked=765 hints_used=1534 deletions=665",
+    "id": "c021"
+  },
+  {
+    "units": [
+      188,
+      289,
+      181
+    ],
+    "spec": "full",
+    "cnf_sha256": "a8a4161107967ea77ed119cf4ed34e7192ef98e634c098c9035bca82ef6dde1b",
+    "lrat_sha256": "65fbb769f8fef335e0b5bf2a51ee45bc5fdba694a62c53cf723b24b28d35b405",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144712 lemmas_checked=771 hints_used=1548 deletions=665",
+    "id": "c022"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      -212
+    ],
+    "spec": "full",
+    "cnf_sha256": "ef8830259b59aaad12f00f4cf39790d15eb612eec9b7cda2d290cb2a9282da3b",
+    "lrat_sha256": "f8306920bd11acb03a53b2c0e961558e567d334bf081f9a34cd0bce8e2d13b5c",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144713 lemmas_checked=767 hints_used=1535 deletions=665",
+    "id": "c023"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      -81
+    ],
+    "spec": "full",
+    "cnf_sha256": "a5ff045e91bba5d730ac61e7062b4245ae256eec136a4dfca5a12ce37316a0b9",
+    "lrat_sha256": "57683130e22693f466f4b12f906029e8fb385d3ae94104d86dff42561ad7a4f7",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144714 lemmas_checked=767 hints_used=1535 deletions=666",
+    "id": "c024"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      -281,
+      -282,
+      -283
+    ],
+    "spec": "full",
+    "cnf_sha256": "f452c66980523d066ded26dfb59c60a07820fd4f856ec5b213074125d1a00ff1",
+    "lrat_sha256": "82552bb8bd2e443b0e600e7efc66605574afd4c44e6fd658e86b0825ee204711",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=10630 hints_used=26946 deletions=10014",
+    "id": "c025"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      281,
+      -382,
+      -383,
+      -384
+    ],
+    "spec": "full",
+    "cnf_sha256": "1682e4f465f06d9db3b4993bb53ef67cb1f25c314af1bc228c2c8cd9b3dcd72e",
+    "lrat_sha256": "d8f0ed2a972169d5ee425bbce1f2fca1ed8532e505f133fcb6d1f9c3f99670d4",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144718 lemmas_checked=1048 hints_used=4185 deletions=735",
+    "id": "c026"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      281,
+      382,
+      -21,
+      -22,
+      -23,
+      -24
+    ],
+    "spec": "full",
+    "cnf_sha256": "ba24cbabf6991dbe8b84c89c9a9c374850ee8d7d3805a707ad5f6c135d6c2310",
+    "lrat_sha256": "eb053eb40ca3463f4cc1435c2f80f227ae093f6dab4516d584a95baa97433f56",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144720 lemmas_checked=800 hints_used=1611 deletions=666",
+    "id": "c027"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      281,
+      382,
+      21
+    ],
+    "spec": "full",
+    "cnf_sha256": "fa7ca12f9dcb5efa815c3e9ea9d7f9f303d632ebbf3e0ffe54ee7d2e6e633f6d",
+    "lrat_sha256": "ce3f0564f56a2429434d94450cc68259bd8ea480c85ea43e463abe52124938c3",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=405363 hints_used=11375538 deletions=135148",
+    "id": "c028"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      281,
+      382,
+      22,
+      -239
+    ],
+    "spec": "full",
+    "cnf_sha256": "fbffdb56813290d98d158477a1c0cb1980b223e7d73f9b198aedc3bcb0c6d3e2",
+    "lrat_sha256": "c52f7e437a4a8a238af65cd0ff7c30ed8e8d429a1dfb9f305db5bd18984a6d38",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144718 lemmas_checked=858 hints_used=2125 deletions=677",
+    "id": "c029"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      281,
+      382,
+      22,
+      239
+    ],
+    "spec": "full",
+    "cnf_sha256": "31ea89a107b5a1715a872b5337102f7b5e2c03b22fabd170f6e100d45919ef00",
+    "lrat_sha256": "2c17a185b1ab281f69b0324b7b05fea227ae49782816fd387e73204089c96625",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144718 lemmas_checked=423504 hints_used=11679054 deletions=124492",
+    "id": "c030"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      281,
+      382,
+      23
+    ],
+    "spec": "full",
+    "cnf_sha256": "d9297c2ea0756c4892fe1cd96735fe8e5313cf40079e3eebf3d83c5b6665f3c7",
+    "lrat_sha256": "c7004e401239026f42ba59fc0ffcaf945c8d18f4bec5ba050b30e0aeded10b73",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=302897 hints_used=7628415 deletions=102210",
+    "id": "c031"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      281,
+      382,
+      24
+    ],
+    "spec": "full",
+    "cnf_sha256": "90395614c6667b15786cfe8d5228871de93c1dc39a6096bc45d6b2ac7a0eaa4e",
+    "lrat_sha256": "49c160d6e537d64e885d5051e4d30ee037e02d47961f44ada0bae1baf4751b90",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=338984 hints_used=9152704 deletions=105570",
+    "id": "c032"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      281,
+      383
+    ],
+    "spec": "full",
+    "cnf_sha256": "b2701ddde9a6ee988842031a6dd38194969ce90cb90396fde889008511858a76",
+    "lrat_sha256": "f5bf8e7573ad401ba3405dc50a031e82e56a4ce7b39f0a42c259030f32cf29c5",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144716 lemmas_checked=253927 hints_used=6264315 deletions=93537",
+    "id": "c033"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      281,
+      384
+    ],
+    "spec": "full",
+    "cnf_sha256": "98fb9fc154623ee95bc1607cd7a55e7dc1458e5d51afc280148d73b9c8215579",
+    "lrat_sha256": "6cbf19c07e1149619e56b06d9cdb272dd3f763a8b8a1736a2cd98209e0d9c15e",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144716 lemmas_checked=177759 hints_used=3625356 deletions=85263",
+    "id": "c034"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      282,
+      -21,
+      -22,
+      -23,
+      -24
+    ],
+    "spec": "full",
+    "cnf_sha256": "f77c3e9b29f8bff6d21e20efbadedcff670c40effd39ecf8f435c9d9a3b4d0cc",
+    "lrat_sha256": "381d9cc52ad955a920c17452ab37aa0913ca45d00c52d85b00786edff691c84a",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144719 lemmas_checked=795 hints_used=1602 deletions=666",
+    "id": "c035"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      282,
+      21,
+      -110
+    ],
+    "spec": "full",
+    "cnf_sha256": "2351b243c3f2750f5e0af12a65aea2f835a389f01570cccc97477ec1b96fe6c5",
+    "lrat_sha256": "e803c19c6ff997c1c9ad4a26fb3671218bf58f8650e0b1fc0effd03aef8c56fe",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=795 hints_used=1599 deletions=666",
+    "id": "c036"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      282,
+      21,
+      110,
+      -381,
+      -382,
+      -383,
+      -384
+    ],
+    "spec": "full",
+    "cnf_sha256": "3fde206aeda7b1235575b20b69d6467b4562b6b5c03d87801ca7313f1886ee6a",
+    "lrat_sha256": "0b52405be442d0e0743c603a04daf86aa52fd353dfbdd84552df0327fee9e97c",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144721 lemmas_checked=800 hints_used=1613 deletions=667",
+    "id": "c037"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      282,
+      21,
+      110,
+      381
+    ],
+    "spec": "full",
+    "cnf_sha256": "4bc47a12569388c81041c5c1a7453a05d0765c9983eaa23523940ab4008726e2",
+    "lrat_sha256": "1fc897daef3dc58922a1206547e2856c84ed6ad174b1ff00a5032441cf827fc0",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144718 lemmas_checked=252004 hints_used=6507002 deletions=89191",
+    "id": "c038"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      282,
+      21,
+      110,
+      382
+    ],
+    "spec": "full",
+    "cnf_sha256": "38d67632e927babe8daab4d0781cb189068a7e07e7d7752b8d76794ae710c73e",
+    "lrat_sha256": "0c3c733652ccedb3208bf088adb41068fa0ec77761bdba60ed644ec989b24fc6",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144718 lemmas_checked=914887 hints_used=32575611 deletions=189619",
+    "id": "c039"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      282,
+      21,
+      110,
+      383
+    ],
+    "spec": "full",
+    "cnf_sha256": "10166eff68cdbf056a0a19aac6ac42ee4b3db311bef9bf30d09ade6a602a4a76",
+    "lrat_sha256": "15076fc70eff3ea769c83bec4349969345e3944b10106ec7e0e06634d7ada894",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144718 lemmas_checked=911037 hints_used=30112504 deletions=229618",
+    "id": "c040"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      282,
+      21,
+      110,
+      384
+    ],
+    "spec": "full",
+    "cnf_sha256": "4882af26f4dbe43f5f9169a5600f2dd903bf595f691d4f980493745b0f8720dc",
+    "lrat_sha256": "67ba8805eb33f291f074b1d730187a8bd41c727a1cf69b75bb93cdbb39c5fd2f",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144718 lemmas_checked=756997 hints_used=26198026 deletions=171968",
+    "id": "c041"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      282,
+      22,
+      -236,
+      -238,
+      -239
+    ],
+    "spec": "full",
+    "cnf_sha256": "ad01383885069c3ba0450802142cd9d37be39312ad1da60e49431206858fb220",
+    "lrat_sha256": "25360e047cdf9c05f4dc37e55154fde3989d9e2ec42a2b0c10e09d79fc6a9203",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144719 lemmas_checked=807 hints_used=1633 deletions=666",
+    "id": "c042"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      282,
+      22,
+      236
+    ],
+    "spec": "full",
+    "cnf_sha256": "086aa142c2e2610c4893bdb16df8d5362873c9c49197732d97d4e191c07ef692",
+    "lrat_sha256": "df0a8bf1ce39c21c7fb0a44b689ab279eb3d1eaf50d83cf84300f7b6155bd651",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=3472270 hints_used=131249867 deletions=484011",
+    "id": "c043"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      282,
+      22,
+      238
+    ],
+    "spec": "full",
+    "cnf_sha256": "998c0c7ccea627e759606c65133c025e1956963931b1320266a3262cd9ba322a",
+    "lrat_sha256": "a46bfadea2dc268670d3564cb1893205cee5b04c519d6d94806ca7520cf04025",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=2523590 hints_used=95454265 deletions=420622",
+    "id": "c044"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      282,
+      22,
+      239
+    ],
+    "spec": "full",
+    "cnf_sha256": "da577e868937028bbde711866cb4ece71207abc361f4b9de05d95163e4328fb9",
+    "lrat_sha256": "e4009031b6fe365ed27a5133e3ddeb2366361062633bf3173c365734ba17c325",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=3166652 hints_used=124771940 deletions=445714",
+    "id": "c045"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      282,
+      23,
+      -381,
+      -382,
+      -383,
+      -384
+    ],
+    "spec": "full",
+    "cnf_sha256": "b52d4a9e68784f30368dc38ab0f8ce8395e7278d28de66976674e336d4a65580",
+    "lrat_sha256": "ea0b663dcba4c0e6e9e9b41cd86fe762a71847a5a1adb05559d1b47dc60105c3",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144720 lemmas_checked=802 hints_used=1617 deletions=666",
+    "id": "c046"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      282,
+      23,
+      381
+    ],
+    "spec": "full",
+    "cnf_sha256": "a169229d6c6fb7c3cabb63a31ba4ac6f41ecb5e8f825fef8102fa4d78c462f37",
+    "lrat_sha256": "a84098b8595d088983e572ea1ada53b231f4a52d70ddeb1e2ba22d28eee77d52",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=204096 hints_used=4395836 deletions=91342",
+    "id": "c047"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      282,
+      23,
+      382
+    ],
+    "spec": "full",
+    "cnf_sha256": "0dde470eacf6723e9be9778d1eab763a496542537ec35fb8aae88793a33d0aa4",
+    "lrat_sha256": "cc701dfa2899077d0641465ef8aae90f6ff792ce5df93129c8acc83bd498f137",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=571605 hints_used=18229876 deletions=163793",
+    "id": "c048"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      282,
+      23,
+      383
+    ],
+    "spec": "full",
+    "cnf_sha256": "6db73b07b50e47df7d01ca927c37fc8890d432eaa17b8db88caf2fa2817ff07b",
+    "lrat_sha256": "f1a931aebeecfc504d2271cd23a864b638ecb44ad9a3943312ea50aa8c80156e",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=654462 hints_used=20162191 deletions=192481",
+    "id": "c049"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      282,
+      23,
+      384
+    ],
+    "spec": "full",
+    "cnf_sha256": "42593353672ce525841dd1f5902c836e02b2afdf070877eee24996a3e0110ddb",
+    "lrat_sha256": "45f7c331f3fbcfc182c3554218f96ce18ef1465a803eccc272cb21e811185b54",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=547408 hints_used=17248155 deletions=147180",
+    "id": "c050"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      282,
+      24,
+      -381,
+      -382,
+      -383,
+      -384
+    ],
+    "spec": "full",
+    "cnf_sha256": "4f3421c35a60d8c6c8c76846aa8a452aa56b6a52990b858c0f53eb60ffd77bd9",
+    "lrat_sha256": "c9fd423ef4531dc37bd67e9c50991885f24251e9cef9cc7ab6753b1b9c942faa",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144720 lemmas_checked=802 hints_used=1617 deletions=666",
+    "id": "c051"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      282,
+      24,
+      381
+    ],
+    "spec": "full",
+    "cnf_sha256": "1dd4ae59362fe9cfcf4dc1ed6836a7dfc888f623ca15cdffb7c0a8cb92c816e0",
+    "lrat_sha256": "6a59bbe3c1b800df01dfa693d5c46430d0d828690c89f2b6a454270797a30977",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=229516 hints_used=4851677 deletions=105884",
+    "id": "c052"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      282,
+      24,
+      382
+    ],
+    "spec": "full",
+    "cnf_sha256": "dc0405156c30e9e40942aa7a476e897ad04a1b8ef51c3cfdd0e1dbfd944a2c71",
+    "lrat_sha256": "dd943d8afd10fc767e462e380e3062a1db8c6b622f094b625d8c56e7a07c17d1",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=805526 hints_used=26020044 deletions=183985",
+    "id": "c053"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      282,
+      24,
+      383
+    ],
+    "spec": "full",
+    "cnf_sha256": "b8711a834c9327d485b40b865d0ccc8edf6d5458a06fd01d836eec9184ba56eb",
+    "lrat_sha256": "ade2627601946a421a24071ea5042e7454802dbbe8952eee7bffa2684a9f07f5",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=662210 hints_used=21811434 deletions=161481",
+    "id": "c054"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      282,
+      24,
+      384
+    ],
+    "spec": "full",
+    "cnf_sha256": "bf8a203f37f0e7c4cd2edcb89181a85f7d9ace4f40921157eacc1196a1d25814",
+    "lrat_sha256": "d67005006a4d42c336bd8ea9053f20d1539be1d5309278d5d73e46c946874791",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=688580 hints_used=21798185 deletions=175473",
+    "id": "c055"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      283,
+      -21,
+      -22,
+      -23,
+      -24
+    ],
+    "spec": "full",
+    "cnf_sha256": "733fa4c70a8128c454da7f559307cd241f99ad688df2551f06996c8f33fb7666",
+    "lrat_sha256": "7a19e78bcb47092668631a6d87d8ebe3b6047bb4e28811323a1eea7dc06328bc",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144719 lemmas_checked=792 hints_used=1593 deletions=666",
+    "id": "c056"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      283,
+      21,
+      -110
+    ],
+    "spec": "full",
+    "cnf_sha256": "376677cfc12f8cb3167c1764532f2bbb44682d0c8f2278188c19358229151654",
+    "lrat_sha256": "d318c26c053c2cad16a19bb26473421563ad2c524abdaf1764c5fe4904fafc6d",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=793 hints_used=1592 deletions=666",
+    "id": "c057"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      283,
+      21,
+      110
+    ],
+    "spec": "full",
+    "cnf_sha256": "b5c2aeb7396a0c3aabd9b3aab5de4297a027cc7b2881f74dc15212ed746485e5",
+    "lrat_sha256": "e45c03c1e92a1d2c96ac2005a11348fedc9511f0509189672631350d9939b796",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=3147986 hints_used=131863401 deletions=522686",
+    "id": "c058"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      283,
+      22,
+      -236,
+      -238,
+      -239
+    ],
+    "spec": "full",
+    "cnf_sha256": "7d48002981d7f088d954edcda7c1797fd533c0edfcd962f753f43cdd53f7be71",
+    "lrat_sha256": "48e0bbccc5a7efad1440241922f5aed287d1caf2ee04c4f637b0556a4ad22ae9",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144719 lemmas_checked=840 hints_used=1789 deletions=671",
+    "id": "c059"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      283,
+      22,
+      236
+    ],
+    "spec": "full",
+    "cnf_sha256": "e32a715355b0f9ca732795b804ef737cef9b0360240b991d725fcc31180c6181",
+    "lrat_sha256": "610ae2467ed557db8e3e98b5f9e3c4ed4f74437618ebb31176250195d66d3800",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=2829292 hints_used=110166385 deletions=468858",
+    "id": "c060"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      283,
+      22,
+      238
+    ],
+    "spec": "full",
+    "cnf_sha256": "164fa7109e4c87bd863dd1d76746c7352085e5544854301820af17eae3016998",
+    "lrat_sha256": "1d973bd4f77b6d1fb746e3994926c3a85fb1f9a27b2a3502055c8507e139c310",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=2125211 hints_used=79206162 deletions=394696",
+    "id": "c061"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      283,
+      22,
+      239
+    ],
+    "spec": "full",
+    "cnf_sha256": "2c59eecd60ecd96087716039ac63fbfb3c34609c4ba0ee06442e8b689d84110b",
+    "lrat_sha256": "7f2afe1263c9e1ddbd4a4ef9685d40d7250cf02cd2f877aacb80a8acd421a03b",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=2717889 hints_used=104882889 deletions=461839",
+    "id": "c062"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      283,
+      23,
+      -381,
+      -382,
+      -383,
+      -384
+    ],
+    "spec": "full",
+    "cnf_sha256": "26510a3c02e78ea41251ad169b1b58c6e67b35025505034e320dbd26e2db2cd2",
+    "lrat_sha256": "97895e5e6e184f72def8ee765e2311ca0dcc5582c8d5687228919df86ef0c5f4",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144720 lemmas_checked=799 hints_used=1608 deletions=666",
+    "id": "c063"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      283,
+      23,
+      381
+    ],
+    "spec": "full",
+    "cnf_sha256": "f3ae4d97830dc01a3cc4cf8756af3c4acae31856664a837272eaf600cdd8871e",
+    "lrat_sha256": "8d9d67711dcfad92c98b5d6ba43e961a22d41a22dff4d868406cccbe9a3d6f5d",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=246506 hints_used=5900362 deletions=86805",
+    "id": "c064"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      283,
+      23,
+      382
+    ],
+    "spec": "full",
+    "cnf_sha256": "9450197acab26634c477f5f0a7eb68ca3c519319d3de6ae0263844d1a1a0d36f",
+    "lrat_sha256": "ebced3434aac3a744381e56b3a2f94cf0591c1ffa873e7e8fc7f766fbaff172d",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=1512838 hints_used=57204585 deletions=282170",
+    "id": "c065"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      283,
+      23,
+      383
+    ],
+    "spec": "full",
+    "cnf_sha256": "4f879736efd5de490794d231abb050b5bd31976a66761bcba95546bf993b3a2e",
+    "lrat_sha256": "fb231abb19e216c78faef2e88310c4a0de63ac906cd5b4b894d5e8b8150be268",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=491531 hints_used=14545720 deletions=142059",
+    "id": "c066"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      283,
+      23,
+      384
+    ],
+    "spec": "full",
+    "cnf_sha256": "cddaf8168e5a300a06b81e77bc27e3718f0a2189a77baf4ea4ffdd9e3f4457f2",
+    "lrat_sha256": "fec35a8bdef86368b9a81be808b9fd9e7e01fcbb98722e02ee2713f9a99465cd",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=1017663 hints_used=36076124 deletions=184667",
+    "id": "c067"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      283,
+      24,
+      -381,
+      -382,
+      -383,
+      -384
+    ],
+    "spec": "full",
+    "cnf_sha256": "1361f5ad72e7bc5c351273227e12e007e244d80881802f78c04ad225d866b73d",
+    "lrat_sha256": "d36093227e7920f7c47bdc11624c9b4e946ee7a2fa4d60709e51555acbd18236",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144720 lemmas_checked=799 hints_used=1608 deletions=666",
+    "id": "c068"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      283,
+      24,
+      381
+    ],
+    "spec": "full",
+    "cnf_sha256": "f5b09afb92fe24a356bd7436a261ce0002dbf27083a609f74c1c60d274f5b8a4",
+    "lrat_sha256": "e8f9751696792705c34deb48f5b493acc6822fa27a77883a16fe0ecfaaefe287",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=287668 hints_used=6930185 deletions=98812",
+    "id": "c069"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      283,
+      24,
+      382
+    ],
+    "spec": "full",
+    "cnf_sha256": "469d935ce343a06feadb4d225c7c23dbaeb86a6e5e9800aadeb5e93e332fd4ad",
+    "lrat_sha256": "5d7cb48a7448f8fe6b684251b3553a0e7970faa0f87025d648a2c2e667f27972",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=1832245 hints_used=70233632 deletions=372244",
+    "id": "c070"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      283,
+      24,
+      383
+    ],
+    "spec": "full",
+    "cnf_sha256": "ed11afd208cc2f9cac0742043b1d784ba6efbb7d8e49a471fe2bcdcf548249dc",
+    "lrat_sha256": "87e5dd43c12b76f956ea312d071abe1cfaa23d12c8b436d81131c95f77ed0fba",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=569014 hints_used=17111574 deletions=176515",
+    "id": "c071"
+  },
+  {
+    "units": [
+      188,
+      289,
+      182,
+      212,
+      81,
+      283,
+      24,
+      384
+    ],
+    "spec": "full",
+    "cnf_sha256": "6ba4b22fc975f75043a4a34060a8a27372a9ffea944439ec2df1a3bad55d58b2",
+    "lrat_sha256": "6ab7e9ad7999d97005851c8573ada12d87aef2a2217cb809670a8901f42a42ce",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=1457338 hints_used=54531412 deletions=296312",
+    "id": "c072"
+  },
+  {
+    "units": [
+      188,
+      289,
+      183
+    ],
+    "spec": "full",
+    "cnf_sha256": "07ba317c86ac98755f4036c281dc7193ee969e24a2863eeb87a230011ab474dd",
+    "lrat_sha256": "6648484b4e664cd4987ef183ef87f207b8ce90970cb918fe0a46ba0db72a9613",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144712 lemmas_checked=798 hints_used=1807 deletions=674",
+    "id": "c073"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      -212
+    ],
+    "spec": "full",
+    "cnf_sha256": "435adbf22b894cfd4de30a8a927fccc917b9bca99698726fdf58f57167c4e67c",
+    "lrat_sha256": "5e9dc5048413fcbddd5ee38e4ade2ed29f616c9837f8a5d79980a5b783a91bd2",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144713 lemmas_checked=767 hints_used=1535 deletions=665",
+    "id": "c074"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      -81
+    ],
+    "spec": "full",
+    "cnf_sha256": "b93bb4a358959d36bc709e3c76370091899052fec4ac89aa0379f576b3c47903",
+    "lrat_sha256": "6c4d00aeff28c30ebcc4a331944ad6c2f5e71f69cbf9cbf496c6dd22272d8421",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144714 lemmas_checked=767 hints_used=1535 deletions=666",
+    "id": "c075"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      -281,
+      -282,
+      -283
+    ],
+    "spec": "full",
+    "cnf_sha256": "c70997c19ba80395dda29647b189f1102f30db50efeb0afd69f5b56c12de3a99",
+    "lrat_sha256": "74e31a4d44cb0bb8b765611927c5660b1ce9e1d7c5cdd37db2bff10526526464",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=10928 hints_used=24764 deletions=10531",
+    "id": "c076"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      281,
+      -382,
+      -383,
+      -384
+    ],
+    "spec": "full",
+    "cnf_sha256": "e9d0b4e82f1cd8436239d61e34aa80071be3d8d4f2614c2e4fb18638fe3f4835",
+    "lrat_sha256": "1139ecce4629b7127acf088cfea205b9dff473a3104a22eea30750e17b8c141f",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144718 lemmas_checked=883 hints_used=2419 deletions=699",
+    "id": "c077"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      281,
+      382,
+      -21,
+      -22,
+      -23,
+      -24
+    ],
+    "spec": "full",
+    "cnf_sha256": "f9f39abd37c750badaef6b26433d21edcf981e1e1b0ccda1e864ae3fa41fff4d",
+    "lrat_sha256": "2d3ae96047e211db047a4386eb521fe692f3d54497438eae78a66cd22c95a68c",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144720 lemmas_checked=799 hints_used=1608 deletions=666",
+    "id": "c078"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      281,
+      382,
+      21
+    ],
+    "spec": "full",
+    "cnf_sha256": "93bfc244f338835d081a4ca031ab6425c9a7282fded94a2246da6168633c129d",
+    "lrat_sha256": "596ac63299423ee2b8cf9f5d15d9d30af16b2e30cfa1032674b84ac0532292f2",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=427397 hints_used=12312977 deletions=135000",
+    "id": "c079"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      281,
+      382,
+      22
+    ],
+    "spec": "full",
+    "cnf_sha256": "0c322f9d60c144d44618c173476705550a9c661067a9809166fc5bd2893a1525",
+    "lrat_sha256": "997f082b30e78b29ea2fdc6f39942b7c7340c704adc29fa735f6959d8022e928",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=152145 hints_used=3158542 deletions=70215",
+    "id": "c080"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      281,
+      382,
+      23
+    ],
+    "spec": "full",
+    "cnf_sha256": "ac8b868a2d81af4aa36312af2890717620394eafcf5566a7e590fe19503d20da",
+    "lrat_sha256": "de827963e4a4830469842aa34f96cca668fafd08e187ccd490bcfeabee452a94",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=355019 hints_used=9737883 deletions=107907",
+    "id": "c081"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      281,
+      382,
+      24
+    ],
+    "spec": "full",
+    "cnf_sha256": "8bf5c02b885d3b1496cdfd2663fa0b72c9224b5b53c00be461f52ae66e9fe982",
+    "lrat_sha256": "27587d30924395a5beb68c89e4c835604e9450680c9bdcd99b40a493412418bf",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=375041 hints_used=11231003 deletions=101944",
+    "id": "c082"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      281,
+      383
+    ],
+    "spec": "full",
+    "cnf_sha256": "c365a1d8bb3728bad7c4af497361d65ce338857b57cc45191d7212a5511838d6",
+    "lrat_sha256": "6e74ecc502f73e6c4f63826390ab4cd235034b05190687a5cbc43eba9d55408c",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144716 lemmas_checked=213313 hints_used=4869000 deletions=85476",
+    "id": "c083"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      281,
+      384
+    ],
+    "spec": "full",
+    "cnf_sha256": "22c54fa6f8c0798e7f1d686aa4aaae4d41402d89f5403207c6e9603c326bea98",
+    "lrat_sha256": "cb559794ac08831a1fc1728dd6dd8ab36e7f43b4e24bce0061526ea89498c00f",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144716 lemmas_checked=116683 hints_used=2034495 deletions=59113",
+    "id": "c084"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      282,
+      -21,
+      -22,
+      -23,
+      -24
+    ],
+    "spec": "full",
+    "cnf_sha256": "0c9b636ab9f54928799b0000157ea0d4deee354a06ae041c7b4eb6e55a0c7a91",
+    "lrat_sha256": "5b8c376125ba66bd6dd31bdcb876c467359f79fcd41ae3ff92621d7659863c9d",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144719 lemmas_checked=792 hints_used=1593 deletions=666",
+    "id": "c085"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      282,
+      21,
+      -381,
+      -382,
+      -383,
+      -384
+    ],
+    "spec": "full",
+    "cnf_sha256": "183654f8344c81a485bd5621d1cb91dd7ab6f44fd55f9d0e06ebd6acb92a73ae",
+    "lrat_sha256": "f670afde1f03b54f36937ad935cd7f27a5c1582821879ce9f92523ff80ff4f33",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144720 lemmas_checked=799 hints_used=1609 deletions=666",
+    "id": "c086"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      282,
+      21,
+      381
+    ],
+    "spec": "full",
+    "cnf_sha256": "66b1b54a5cbfe4176710f1d22b9329c0603222ca1575142b1fe419e9da3ddc84",
+    "lrat_sha256": "1f4714eda3c8653ed06774f1bd23b0d5aba04c97dcbaf1eb7f1ea9fefa68731d",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=527644 hints_used=15413419 deletions=155161",
+    "id": "c087"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      282,
+      21,
+      382
+    ],
+    "spec": "full",
+    "cnf_sha256": "313bf2457b65477192901b46b5d9e1a2ac4f0dc50899af90b25a33c2bee66cba",
+    "lrat_sha256": "9d93b486f5864dbef0b50e9f65cea3f111a643bf298b9c754330e8a693e578fc",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=3550761 hints_used=149596648 deletions=473962",
+    "id": "c088"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      282,
+      21,
+      383
+    ],
+    "spec": "sparse",
+    "cnf_sha256": "34f928d1bb5e489de06ab214685a8a9bd0b751ab168fff109f877bd89e8b8ef9",
+    "lrat_sha256": "d579b69eb4619c4fbc073e79b7ff99b8c36db471c5af4dfd90c1b28977b8b857",
+    "checker": "VERIFIED: empty clause derived; original_clauses=109030 lemmas_checked=999736 hints_used=37432999 deletions=181785",
+    "id": "c089"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      282,
+      21,
+      384
+    ],
+    "spec": "full",
+    "cnf_sha256": "268e59e45598136f4ad9eaa9087ca0b2aaedfe1f37f8448959a496e5257b8937",
+    "lrat_sha256": "222e5671f04ca6e7f0c9bc3c645fc2e06cb9cb027898a100c64645db6758eee7",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=993120 hints_used=34991953 deletions=206103",
+    "id": "c090"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      282,
+      22,
+      -40
+    ],
+    "spec": "full",
+    "cnf_sha256": "d1270de76d1bd6d76474b4892d34ef85cbd51719e4fc350c6194e6b3d77ebf39",
+    "lrat_sha256": "7fdaee6e906a992ce5fd32b2ccd8c92e10627772a6183d49eb3f24450fba61f8",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=794 hints_used=1594 deletions=666",
+    "id": "c091"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      282,
+      22,
+      40
+    ],
+    "spec": "full",
+    "cnf_sha256": "67d83e9d163bb0ff08e77ae0255eaa48c638d1d557d2dc3be106814523d26b24",
+    "lrat_sha256": "2351fff406eea1692acbe8136a00f28733f97b077482c1d6717e14f8610a02cf",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=2752642 hints_used=102942502 deletions=473138",
+    "id": "c092"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      282,
+      23,
+      -381,
+      -382,
+      -383,
+      -384
+    ],
+    "spec": "full",
+    "cnf_sha256": "9e126154a3c5abb85ae570af629c06e6f0cc2860aaf7938a1f2a7ddd98346c37",
+    "lrat_sha256": "c7d66c806285483ea5a3bbcabb00aeed4cf7e0eb97ee8a3f770061708877a835",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144720 lemmas_checked=800 hints_used=1611 deletions=666",
+    "id": "c093"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      282,
+      23,
+      381
+    ],
+    "spec": "full",
+    "cnf_sha256": "caad28bbdc45cde1c33ed4684122094ae2c7d2a27ce40850f6a444632360b180",
+    "lrat_sha256": "e1169af336cb454d0fffbd90d98552393cbbd6bf02d504e091b1ed8240f2f4d6",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=277360 hints_used=6749784 deletions=93144",
+    "id": "c094"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      282,
+      23,
+      382
+    ],
+    "spec": "full",
+    "cnf_sha256": "e193ce263e7d562dad4fcfb35c599412dcd4f43c5c864adec26aab0bb310f9be",
+    "lrat_sha256": "bb7969538f34d9f8c8f80db3e452ada081c139415166e6e91ee2ee9d90bc3852",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=2532691 hints_used=100014647 deletions=470320",
+    "id": "c095"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      282,
+      23,
+      383
+    ],
+    "spec": "full",
+    "cnf_sha256": "03a86383fadf08fc5f2983e4a7a440636d507b034b640418e0f37c9c809794b3",
+    "lrat_sha256": "525290e4b1f3b141dd8290d17a088314223792600d20741376035529456fb3fb",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=759500 hints_used=25199556 deletions=172311",
+    "id": "c096"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      282,
+      23,
+      384
+    ],
+    "spec": "full",
+    "cnf_sha256": "77571fbee144ff290a878e17a1219a0203df23ecb519979ac525df816350742c",
+    "lrat_sha256": "0b57c215d7b1556bf8f6d8794334d31b421072b7c3160ff449a292df3d0e6585",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=841587 hints_used=27033938 deletions=214505",
+    "id": "c097"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      282,
+      24,
+      -381,
+      -382,
+      -383,
+      -384
+    ],
+    "spec": "full",
+    "cnf_sha256": "85596019f807f34872ff6588708588b7362f725ed38d44a37a8421c33f459ec5",
+    "lrat_sha256": "708c5e83bbb8f610f25ad3dfc182981d754fbd8fdf8ed27350a4121dca07402a",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144720 lemmas_checked=800 hints_used=1611 deletions=666",
+    "id": "c098"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      282,
+      24,
+      381
+    ],
+    "spec": "full",
+    "cnf_sha256": "d57a604075b7174aa2a1564ebf6fb06b5bce86892c1957d0060731520b952a3c",
+    "lrat_sha256": "ab7e026bdd4c00b28ec097e5542bac5373b1a6c0812c05b5d83a5c7769db72eb",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=328329 hints_used=8511035 deletions=108425",
+    "id": "c099"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      282,
+      24,
+      382
+    ],
+    "spec": "full",
+    "cnf_sha256": "3bfcd542fb7710e7e54228616528eb619c3de8ab8a68d76e0e4cab59b6ea64c7",
+    "lrat_sha256": "134baed2b8c7175cc0b1ee136642b2cea7e627c8989ffbf781300b7b68aeefb8",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=2714906 hints_used=106378120 deletions=415308",
+    "id": "c100"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      282,
+      24,
+      383
+    ],
+    "spec": "full",
+    "cnf_sha256": "27f02c7c0683861249e615f53a41804524f954abe13ab131802116c6c676ccb5",
+    "lrat_sha256": "e4d858900c950a5bab4198fab136ecc5921c7ef0c2613ab150b4bfa4e57946d9",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=820485 hints_used=27421544 deletions=186597",
+    "id": "c101"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      282,
+      24,
+      384
+    ],
+    "spec": "full",
+    "cnf_sha256": "4f8b5346208f3e8075bf137076e3c3217a66dc5c59b55acab5e13beffed0e600",
+    "lrat_sha256": "256b83fab869478f50d8b5032c0876cc362ed23a834ee1903b4aac349b7647c9",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=1056638 hints_used=36899529 deletions=206275",
+    "id": "c102"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      283,
+      -21,
+      -22,
+      -23,
+      -24
+    ],
+    "spec": "full",
+    "cnf_sha256": "f03fb595f8aded3b01524a13599acc7bb5a0cb7ade43578e0b9ba1e41e92d4eb",
+    "lrat_sha256": "acba044ce33da23230be595d471074be753002ab820bbd8d4ce18d84ecd9dbdf",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144719 lemmas_checked=792 hints_used=1593 deletions=666",
+    "id": "c103"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      283,
+      21,
+      -381,
+      -382,
+      -383,
+      -384
+    ],
+    "spec": "full",
+    "cnf_sha256": "d7d4462b722c077fab98785cfb883d4bd38cb01e147a38156c907cb7b44b7ec0",
+    "lrat_sha256": "99803fa8cc30842902c13fb8bd0dcab3ee5c00e73c4918d7ffe622b8e59e79a3",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144720 lemmas_checked=799 hints_used=1609 deletions=666",
+    "id": "c104"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      283,
+      21,
+      381
+    ],
+    "spec": "full",
+    "cnf_sha256": "88f0ce89bec0a4603ca306a8d21e1b477df7b7d781518936ff6e064311c4293b",
+    "lrat_sha256": "1ba6e32946d0c18e7d9dfe31f776c352677e49445c6913511503a96231e237ba",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=271431 hints_used=6637994 deletions=95209",
+    "id": "c105"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      283,
+      21,
+      382
+    ],
+    "spec": "sparse",
+    "cnf_sha256": "9a87ca59fd85549d15b30039fddeecff6e3273de7480b4de9d57aa580da4c53b",
+    "lrat_sha256": "53700082b9f8e6459b7270c1d2683f801bfbfd6094f58f3ba75aaa524cf01b59",
+    "checker": "VERIFIED: empty clause derived; original_clauses=109030 lemmas_checked=3034140 hints_used=124876494 deletions=449779",
+    "id": "c106"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      283,
+      21,
+      383
+    ],
+    "spec": "full",
+    "cnf_sha256": "8e78da5abf61a6b38647a14b1b8f8ca1d40fc964795f13689efc14582d3353d8",
+    "lrat_sha256": "9e9dd391b69eaa5effdcb6b89c24ba2db3f17e9de6124b1a0c474f12f3bde02a",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=729743 hints_used=24936491 deletions=169625",
+    "id": "c107"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      283,
+      21,
+      384
+    ],
+    "spec": "full",
+    "cnf_sha256": "e72d601eeccfa3b625fcfdb0ae6b681f0a65c5b4adb66cbd9a90319b4c94227c",
+    "lrat_sha256": "c26c22331b7a1716b312fe3d249ffe291d51e61e42f1d983c9a4446d316ff9a1",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=869771 hints_used=30218690 deletions=184608",
+    "id": "c108"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      283,
+      22,
+      -40
+    ],
+    "spec": "full",
+    "cnf_sha256": "87ad6525c9d47d382e8348d9043ce32da0fbb163983a3f080dcadcab46eee086",
+    "lrat_sha256": "dccc9dd0247c73a9419a79c2c69bc48b19af9ef26d04535d12a79c2327eda8f7",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=794 hints_used=1594 deletions=666",
+    "id": "c109"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      283,
+      22,
+      40
+    ],
+    "spec": "full",
+    "cnf_sha256": "285b295dadb07030541abcd924718dbc3d600fb3f0ceeef5d70e1799b3da48f9",
+    "lrat_sha256": "25bc740b9328a86ef53d07b8950c69454b379271d7daf2e0ce9046399e045be6",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=2445231 hints_used=98890199 deletions=380044",
+    "id": "c110"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      283,
+      23,
+      -381,
+      -382,
+      -383,
+      -384
+    ],
+    "spec": "full",
+    "cnf_sha256": "5f4a458fd5b32f368897d5963fa81b7c3200ace4ed9e655cd6d7986e09f28385",
+    "lrat_sha256": "08c670294259d6b1b27bebb5400b69f55613ab9c41678f9bbafc7910dd732498",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144720 lemmas_checked=800 hints_used=1611 deletions=666",
+    "id": "c111"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      283,
+      23,
+      381
+    ],
+    "spec": "full",
+    "cnf_sha256": "7f64e3000774b0fd15c242c39c48a68bc320a0eb794cc39dcbcbb547b551919c",
+    "lrat_sha256": "8f888e5cb7888c7982c879745ad6c061224dab0d87b64df1dbd0d4fab54f0158",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=210892 hints_used=4522175 deletions=89170",
+    "id": "c112"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      283,
+      23,
+      382
+    ],
+    "spec": "full",
+    "cnf_sha256": "7a1a52efa447d3ba0c8b63a81c83a3375eba9f3616538b61cf9d707c358f82d8",
+    "lrat_sha256": "c2ed5e31ce8c79e0e5ebd21ac7304340bca0b7bb2a7becdfba21ec5c03f27cca",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=2299557 hints_used=90715735 deletions=413753",
+    "id": "c113"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      283,
+      23,
+      383
+    ],
+    "spec": "full",
+    "cnf_sha256": "4ee32cd3c6b5f73770f898ba9529d917c7476915132ba5b4b0f0101d4e2cad0e",
+    "lrat_sha256": "1e9e5a4ab6f3fe5ecdaab8507383de53ff2b6e4830c50a4679f995bc5120ce22",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=436025 hints_used=12569164 deletions=137796",
+    "id": "c114"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      283,
+      23,
+      384
+    ],
+    "spec": "full",
+    "cnf_sha256": "36fcb2dc4f516b0ea4057eb1665ee1e7cf5647a7735fe9d7de85a1d12b4eb8a4",
+    "lrat_sha256": "a1706c8cc8cfab279d66e79b48f58560e5cfd9ab5d9430fa32aadb035e25886f",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=748170 hints_used=23573760 deletions=192191",
+    "id": "c115"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      283,
+      24,
+      -381,
+      -382,
+      -383,
+      -384
+    ],
+    "spec": "full",
+    "cnf_sha256": "2620f4f08292e7643cff8fa04365447659a80832eb31b240f3aa4b175025d46f",
+    "lrat_sha256": "59ecbca561754d7a895e40e6b9c345d604b85702f7fe52e82be2bffa228edd70",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144720 lemmas_checked=800 hints_used=1611 deletions=666",
+    "id": "c116"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      283,
+      24,
+      381
+    ],
+    "spec": "full",
+    "cnf_sha256": "027643bc1d9222b9c8ab2cdb1fa34b4ec3609851484e933f07882fb6adbec2da",
+    "lrat_sha256": "6313ba713a6ee1e75f759e9e941edda35d48c08c9ea051c1ecb5a45b8260f4f4",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=243454 hints_used=5849792 deletions=86619",
+    "id": "c117"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      283,
+      24,
+      382
+    ],
+    "spec": "full",
+    "cnf_sha256": "fb7417a42685991a539a49810254ec82796f01643696ab3ba985161cc4260429",
+    "lrat_sha256": "0361fe5581e67bb423f86db57fb6806d00c9c5d81d04910b54d2d3a680c36ff1",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=2440042 hints_used=98605520 deletions=390600",
+    "id": "c118"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      283,
+      24,
+      383
+    ],
+    "spec": "full",
+    "cnf_sha256": "0fd446a4dda5e51786ebd07c2bed5e086cee3e53d2ed72928feb0e3774ea81a7",
+    "lrat_sha256": "d2aa797ee05fe8ccfcfdcca207e5ac3dae089121ddc187a65b495b6f7d2c64d0",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=550876 hints_used=17440811 deletions=157131",
+    "id": "c119"
+  },
+  {
+    "units": [
+      188,
+      289,
+      184,
+      212,
+      81,
+      283,
+      24,
+      384
+    ],
+    "spec": "full",
+    "cnf_sha256": "e55655fedb135e2b994fe95d2f9ccf5cdfc0fe0fd135161c73d54a4b262dd494",
+    "lrat_sha256": "b93199842fd0428e651dbeea3a9496d113e70d3bee57a70682108bd80d4b2a5f",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144717 lemmas_checked=922879 hints_used=32442382 deletions=178778",
+    "id": "c120"
+  },
+  {
+    "units": [
+      188,
+      289,
+      185
+    ],
+    "spec": "full",
+    "cnf_sha256": "d0dfca1daa7f1e5f1db8a4eaaabb6a77d5c57918b47bd1e195c84d08724400f4",
+    "lrat_sha256": "23dbc8cbfe0993a0d580ff0aaea75c62b7ae2ff140f883f2487f010266c8587e",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144712 lemmas_checked=760 hints_used=1521 deletions=665",
+    "id": "c121"
+  },
+  {
+    "units": [
+      188,
+      290
+    ],
+    "spec": "full",
+    "cnf_sha256": "bb96bb356fb68611ae0b7ff338318023b2fa9b5dd443e32014c84245f365e85a",
+    "lrat_sha256": "0e2e021712c73fbb719c0b9dab72760ea8ddfb51d3ee8597b5f2bb83aa65f95e",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144711 lemmas_checked=746 hints_used=1492 deletions=665",
+    "id": "c122"
+  },
+  {
+    "units": [
+      190
+    ],
+    "spec": "full",
+    "cnf_sha256": "70266528ef62125fd6f0fe7c27ff04772dc061785bec3c0cc5a38b8f0479f63e",
+    "lrat_sha256": "131e647b196bb8453cca8d12d9e3715e162253953c66c7eaa9115a93b11ef489",
+    "checker": "VERIFIED: empty clause derived; original_clauses=144710 lemmas_checked=732 hints_used=1464 deletions=665",
+    "id": "c123"
+  },
+  {
+    "units": [
+      288,
+      289
+    ],
+    "base_clause": [
+      -288,
+      -289
+    ],
+    "id": "c124"
+  }
+]
